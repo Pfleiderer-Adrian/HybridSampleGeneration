@@ -25,9 +25,11 @@ the navigation. Add every new page to `nav` in `mkdocs.yml`.
 ## Configuration reference
 
 The pages in `docs/configuration/reference/` are generated; do not edit them by
-hand. Parameter names, types and defaults come from the configuration classes,
-the explanations from `DESCRIPTIONS` in `scripts/generate_config_reference.py`.
-After changing a parameter or an explanation, regenerate and verify the pages:
+hand. They are built from `Configuration.schema()`: names, types, defaults,
+allowed ranges and explanations all come from the `param(...)` declarations on
+the configuration classes (see
+[parameter schema](../configuration/index.md#parameter-schema)). After changing
+a parameter, its range or its explanation, regenerate and verify the pages:
 
 ```bash
 python scripts/generate_config_reference.py
