@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://pfleiderer-adrian.github.io/HybridSampleGeneration/
+    about: Guides, configuration reference and quick start.

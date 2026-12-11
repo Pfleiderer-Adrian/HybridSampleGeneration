@@ -1,0 +1,59 @@
+name: Bug report
+description: Report an error or unexpected behavior of the pipeline.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe what you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Failing pipeline stage
+      options:
+        - Ingesting the dataset
+        - Extracting anomalies
+        - Training the generator
+        - Generating synthetic anomalies
+        - Planning hybrid samples (matching)
+        - Materializing hybrid samples (fusion)
+        - Postprocessing
+        - Evaluation or visualization
+        - Installation
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Complete error message
+      description: Paste the full traceback. It is formatted as code automatically.
+      render: text
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Configuration
+      description: Paste the `configuration.json` from the study folder, or the code that sets up the configuration.
+      render: json
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      description: Output of `python -m pip show hybrid-sample-generator`, or the commit if installed from a checkout.
+      placeholder: "1.0.9"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python version, PyTorch version and whether a GPU is used.
+      placeholder: "Ubuntu 24.04, Python 3.12, PyTorch 2.5 with CUDA 12.4"
+  - type: textarea
+    id: data
+    attributes:
+      label: Input data
+      description: Image or volume shape, number of channels, dtype and number of anomalous and control samples, if relevant.
