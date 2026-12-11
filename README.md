@@ -1,9 +1,13 @@
-# [Hybrid Sample Generation](https://pfleiderer-adrian.github.io/HybridSampleGeneration/)
-![Python](https://img.shields.io/badge/Python-14354C?style=flat&logo=python&logoColor=green) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![Tests](https://github.com/Pfleiderer-Adrian/HybridSampleGeneration/actions/workflows/tests.yml/badge.svg)](https://github.com/Pfleiderer-Adrian/HybridSampleGeneration/actions/workflows/tests.yml) [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Pfleiderer-Adrian/HybridSampleGeneration/badges/coverage.json)](https://github.com/Pfleiderer-Adrian/HybridSampleGeneration/actions/workflows/tests.yml) [![DOI:AMLDS63918.2025.11159383](http://img.shields.io/badge/DOI-AMLDS63918.2025.11159383-B31B1B.svg)](https://doi.org/10.1109/AMLDS63918.2025.11159383) [![DOI:AMLDS69611.2026.11723773](http://img.shields.io/badge/DOI-AMLDS69611.2026.11723773-B31B1B.svg)](https://doi.org/10.1109/AMLDS69611.2026.11723773)
+# Hybrid Sample Generation
 
-This project extracts real anomalies from labelled 2D images or 3D volumes,
-trains a generative model, creates multiple synthetic variants and places them
-into original control samples. It is based on the IEEE papers
+[![PyPI](https://img.shields.io/pypi/v/hybrid-sample-generator)](https://pypi.org/project/hybrid-sample-generator/) [![Python versions](https://img.shields.io/pypi/pyversions/hybrid-sample-generator)](https://pypi.org/project/hybrid-sample-generator/) [![Downloads](https://img.shields.io/pypi/dm/hybrid-sample-generator)](https://pypi.org/project/hybrid-sample-generator/) [![Documentation](https://img.shields.io/badge/docs-online-blue)](https://pfleiderer-adrian.github.io/HybridSampleGeneration/) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![Tests](https://github.com/Pfleiderer-Adrian/HybridSampleGeneration/actions/workflows/tests.yml/badge.svg)](https://github.com/Pfleiderer-Adrian/HybridSampleGeneration/actions/workflows/tests.yml) [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Pfleiderer-Adrian/HybridSampleGeneration/badges/coverage.json)](https://github.com/Pfleiderer-Adrian/HybridSampleGeneration/actions/workflows/tests.yml) [![DOI:AMLDS63918.2025.11159383](http://img.shields.io/badge/DOI-AMLDS63918.2025.11159383-B31B1B.svg)](https://doi.org/10.1109/AMLDS63918.2025.11159383) [![DOI:AMLDS69611.2026.11723773](http://img.shields.io/badge/DOI-AMLDS69611.2026.11723773-B31B1B.svg)](https://doi.org/10.1109/AMLDS69611.2026.11723773)
+
+Hybrid Sample Generation turns a few labelled anomalies into many additional
+training samples, so that segmentation and anomaly-detection models can be
+trained even when real defects are rare. It extracts real anomalies from
+labelled 2D images or 3D volumes, trains a generative model, creates multiple
+synthetic variants and places them into original control samples. It is based
+on the IEEE papers
 [AMLDS63918.2025.11159383](https://doi.org/10.1109/AMLDS63918.2025.11159383) and
 [AMLDS69611.2026.11723773](https://doi.org/10.1109/AMLDS69611.2026.11723773).
 
@@ -12,7 +16,7 @@ into original control samples. It is based on the IEEE papers
 ![High-level overview of hybrid sample generation](high_level.png)
 
 
-## [Installation](https://pfleiderer-adrian.github.io/HybridSampleGeneration/getting-started/installation/)
+## Installation
 
 Python 3.10 or newer is required. Install PyTorch for your CPU/CUDA environment
 first if you need a specific build, then:
@@ -26,7 +30,7 @@ For development or the bundled examples, install from a checkout with
 [installation guide](https://pfleiderer-adrian.github.io/HybridSampleGeneration/getting-started/installation/) covers optional
 dependencies such as image harmonization.
 
-## [Usage](https://pfleiderer-adrian.github.io/HybridSampleGeneration/getting-started/quick-start/)
+## Usage
 
 ```python
 from hybrid_sample_generator.configuration import Configuration
@@ -52,7 +56,7 @@ a positive segmentation mask, controls an empty one. The
 [quick start](https://pfleiderer-adrian.github.io/HybridSampleGeneration/getting-started/quick-start/) contains a complete script that
 runs without data files.
 
-## [Documentation](https://pfleiderer-adrian.github.io/HybridSampleGeneration/)
+## Documentation
 
 | Topic | Pages |
 | --- | --- |
@@ -64,7 +68,7 @@ runs without data files.
 | Benchmark | [MVTec AD 2](https://pfleiderer-adrian.github.io/HybridSampleGeneration/mvtec-ad2/) |
 | Development | [Contributing](https://pfleiderer-adrian.github.io/HybridSampleGeneration/development/contributing/) · [Tests](https://pfleiderer-adrian.github.io/HybridSampleGeneration/development/testing/) · [Releases](https://pfleiderer-adrian.github.io/HybridSampleGeneration/development/releases/) |
 
-## [LLM usage statement](https://pfleiderer-adrian.github.io/HybridSampleGeneration/llm-usage/)
+## LLM usage statement
 
 LLM-assisted coding, writing, and analysis are becoming standard in both industry
 and research. While these tools entail risks, we believe that, combined with
@@ -85,7 +89,7 @@ contributed to the results and to what extent:
 If you find an error, please open an
 [issue](https://github.com/Pfleiderer-Adrian/HybridSampleGeneration/issues). Thank you!!
 
-## [Cite this work](https://pfleiderer-adrian.github.io/HybridSampleGeneration/about/#cite-this-work)
+## Cite this work
 
 ```bibtex
 @INPROCEEDINGS{11723773,
@@ -98,7 +102,7 @@ If you find an error, please open an
 }
 ```
 
-## [License](https://pfleiderer-adrian.github.io/HybridSampleGeneration/about/#license)
+## License
 
 This project is licensed under the GNU General Public License v3.0. See
 `LICENSE` for the complete terms.
